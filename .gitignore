@@ -1,0 +1,14 @@
+# Android / Gradle build outputs
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+
+# Auto-synced web asset (copied from root index.html during build)
+android/app/src/main/assets/index.html
+
+# Generated APKs
+*.apk
+*.aab
